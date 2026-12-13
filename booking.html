@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Онлайн-запись и контакты — MUSE</title>
+  <meta name="description" content="Запись в студию маникюра MUSE за четыре шага: услуга, мастер, дата и время, контакты. Адрес и карта студии.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="index.html" class="logo" aria-label="MUSE — на главную">muse<span class="logo__dot">.</span><small>студия маникюра</small></a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="services.html">Услуги и цены</a>
+        <a href="portfolio.html">Работы</a>
+        <a href="index.html#studio">О студии и мастера</a>
+        <a href="booking.html#contacts" class="is-active">Контакты</a>
+      </nav>
+      <a class="btn btn--primary header-cta" href="#bookingTop">Записаться</a>
+      <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu">
+    <nav class="mobile-menu__nav" aria-label="Мобильная навигация">
+      <a href="services.html">Услуги и цены</a>
+      <a href="portfolio.html">Работы</a>
+      <a href="index.html#studio">О студии и мастера</a>
+      <a href="booking.html#contacts">Контакты</a>
+      <a href="#bookingTop">Записаться</a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <strong>+7 (495) 120-45-67</strong>
+      <span>Москва, ул. Большая Дмитровка, 12, 2 этаж</span>
+      <span>Ежедневно с 10:00 до 21:00</span>
+    </div>
+  </div>
+
+  <main>
+    <section class="page-head" id="bookingTop">
+      <div class="wrap page-head__inner">
+        <div>
+          <div class="breadcrumbs"><a href="index.html">Главная</a> <span>/</span> <span>Запись</span></div>
+          <h1>Онлайн-запись</h1>
+        </div>
+        <p>Четыре шага и меньше трёх минут. Подтверждение придёт в выбранный мессенджер, оплата — в студии.</p>
+      </div>
+    </section>
+
+    <section class="booking-shell">
+      <div class="wrap booking-grid">
+        <div class="booking-card" id="bookingShell">
+          <div class="steps" aria-label="Этапы записи">
+            <button class="steps__item is-current" type="button" data-step-label="1"><b>01</b><span>Услуга</span></button>
+            <button class="steps__item" type="button" data-step-label="2"><b>02</b><span>Мастер</span></button>
+            <button class="steps__item" type="button" data-step-label="3"><b>03</b><span>Дата и время</span></button>
+            <button class="steps__item" type="button" data-step-label="4"><b>04</b><span>Контакты</span></button>
+          </div>
+          <div class="progress" aria-hidden="true"><div class="progress__bar" id="progressBar"></div></div>
+
+          <form id="bookingForm" novalidate>
+            <p class="note" id="fromWork" hidden></p>
+
+            <!-- Шаг 1 -->
+            <section class="step is-active" data-step="1">
+              <div class="step__head">
+                <h2>Что делаем?</h2>
+                <p>Можно выбрать несколько услуг — итог и время посчитаются сами.</p>
+              </div>
+              <div class="pick-list" id="stepServices"></div>
+              <div class="step__footer">
+                <div class="step__totals">
+                  <span>Итого: <b data-total-sum>0 ₽</b></span>
+                  <span>Время: <b data-total-time>—</b></span>
+                </div>
+                <button class="btn btn--primary" type="button" data-next="1" disabled>Выбрать мастера</button>
+              </div>
+            </section>
+
+            <!-- Шаг 2 -->
+            <section class="step" data-step="2">
+              <div class="step__head">
+                <h2>К кому идём?</h2>
+                <p>Можно выбрать конкретного мастера или довериться студии.</p>
+              </div>
+              <div class="master-options" id="masterOptions"></div>
+              <div class="step__footer">
+                <button class="btn btn--ghost" type="button" data-back="2">Назад</button>
+                <button class="btn btn--primary" type="button" data-next="2">Выбрать время</button>
+              </div>
+            </section>
+
+            <!-- Шаг 3 -->
+            <section class="step" data-step="3">
+              <div class="step__head">
+                <h2>Когда удобно?</h2>
+                <p>Свободные окна обновляются каждый день. Если нужного времени нет, позвоните нам.</p>
+              </div>
+              <div class="calendar-head">
+                <strong id="calMonth"></strong>
+                <div class="calendar-nav">
+                  <button type="button" data-cal-prev aria-label="Предыдущий месяц">←</button>
+                  <button type="button" data-cal-next aria-label="Следующий месяц">→</button>
+                </div>
+              </div>
+              <div id="calendar"></div>
+              <div class="slots">
+                <p class="slots-hint" id="slotsHint">Сначала выберите дату.</p>
+                <div id="slots"></div>
+              </div>
+              <div class="step__footer">
+                <button class="btn btn--ghost" type="button" data-back="3">Назад</button>
+                <button class="btn btn--primary" type="button" data-next="3" disabled>Ввести данные</button>
+              </div>
+            </section>
+
+            <!-- Шаг 4 -->
+            <section class="step" data-step="4">
+              <div class="step__head">
+                <h2>Как с вами связаться?</h2>
+                <p>Данные нужны только для подтверждения записи. Никакой рассылки.</p>
+              </div>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="name">Имя</label>
+                  <input class="input" id="name" name="name" type="text" placeholder="Как к вам обращаться" autocomplete="given-name">
+                  <span class="field__error">Введите имя — хотя бы два символа.</span>
+                </div>
+                <div class="field">
+                  <label for="phone">Телефон</label>
+                  <input class="input" id="phone" name="phone" type="tel" placeholder="+7 (___) ___-__-__" autocomplete="tel" inputmode="tel">
+                  <span class="field__error">Введите номер полностью: 11 цифр.</span>
+                </div>
+                <div class="field">
+                  <span class="field__label">Куда прислать подтверждение</span>
+                  <div class="choices">
+                    <label class="choice"><input type="radio" name="messenger" value="telegram" checked><span class="choice__dot"></span>Telegram</label>
+                    <label class="choice"><input type="radio" name="messenger" value="whatsapp"><span class="choice__dot"></span>WhatsApp</label>
+                    <label class="choice"><input type="radio" name="messenger" value="call"><span class="choice__dot"></span>Позвоните мне</label>
+                  </div>
+                </div>
+                <div class="field">
+                  <span class="field__label">Пожелания к визиту</span>
+                  <div class="wishes">
+                    <label class="wish"><input type="checkbox" name="wish" value="Тихий визит без разговоров"><span class="wish__box"></span>Тихий визит без разговоров</label>
+                    <label class="wish"><input type="checkbox" name="wish" value="Нужен ремонт ногтя"><span class="wish__box"></span>Нужен ремонт ногтя</label>
+                    <label class="wish"><input type="checkbox" name="wish" value="Аллергия на компоненты"><span class="wish__box"></span>Аллергия на определённые компоненты</label>
+                  </div>
+                </div>
+              </div>
+              <label class="consent" id="consentField">
+                <input type="checkbox" id="consent" style="margin-top: 3px;">
+                <span>Согласен с <a href="privacy.html" target="_blank">политикой конфиденциальности</a> и обработкой персональных данных.</span>
+              </label>
+              <div class="step__footer">
+                <button class="btn btn--ghost" type="button" data-back="4">Назад</button>
+                <button class="btn btn--primary" type="button" id="bookingSubmit">Подтвердить запись</button>
+              </div>
+            </section>
+          </form>
+
+          <!-- Экран подтверждения -->
+          <div class="booking-result" id="bookingResult" hidden>
+            <div class="booking-result__icon">✓</div>
+            <h2>Запись почти готова</h2>
+            <p>Проверьте детали. Подтверждение придёт в мессенджер в течение 15 минут в рабочее время.</p>
+            <ul class="result-card">
+              <li><span>Услуги</span><b id="sumServices">—</b></li>
+              <li><span>Мастер</span><b id="sumMaster">—</b></li>
+              <li><span>Дата</span><b id="sumDate">—</b></li>
+              <li><span>Время</span><b id="sumTime">—</b></li>
+              <li><span>Длительность</span><b id="sumDuration">—</b></li>
+              <li class="result-card__price"><span>Итого</span><b id="sumPrice">—</b></li>
+            </ul>
+            <ul id="sumServicesList" hidden></ul>
+            <div class="result-actions">
+              <button class="btn btn--primary" type="button" id="addIcs">Добавить в календарь</button>
+              <a class="btn btn--ghost" href="index.html">На главную</a>
+            </div>
+          </div>
+        </div>
+
+        <aside class="summary" aria-label="Сводка записи">
+          <h3>Ваша запись</h3>
+          <ul class="summary__list">
+            <li><span>Сумма</span><b data-total-sum>0 ₽</b></li>
+            <li><span>Длительность</span><b data-total-time>—</b></li>
+            <li><span>Мастер</span><b id="sumMasterShort">любой</b></li>
+            <li><span>Дата</span><b id="sumDateShort">не выбрана</b></li>
+          </ul>
+          <div class="summary__total">
+            <strong data-total-sum>0 ₽</strong>
+            <span>к оплате в студии</span>
+          </div>
+          <p class="summary__note">Оплата картой или наличными после процедуры. Отменить запись можно за 3 часа без потери депозита — депозита у нас нет.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Контакты -->
+    <section class="contacts" id="contacts">
+      <div class="wrap contacts-grid">
+        <div data-reveal>
+          <p class="eyebrow">Контакты и локация</p>
+          <h2 class="h2">Две минуты<br>от Кузнецкого Моста</h2>
+          <dl class="contact-list">
+            <div>
+              <dt>Адрес</dt>
+              <dd>Москва, ул. Большая Дмитровка, 12, 2 этаж, вход со двора.<br>Ориентир — арка между кофейней и книжным, домофон 12.</dd>
+            </div>
+            <div>
+              <dt>Как добраться</dt>
+              <dd>Метро «Кузнецкий Мост», выход № 3 — 4 минуты пешком. Парковка во дворе, два места для клиентов.</dd>
+            </div>
+            <div>
+              <dt>График</dt>
+              <dd>Ежедневно с 10:00 до 21:00. Последняя запись — в 19:30.</dd>
+            </div>
+            <div>
+              <dt>Телефон</dt>
+              <dd><a class="contact-big" href="tel:+74951204567">+7 (495) 120-45-67</a></dd>
+            </div>
+            <div>
+              <dt>Мессенджеры</dt>
+              <dd>
+                <a href="https://t.me/muse_studio" target="_blank" rel="noopener">Telegram</a> ·
+                <a href="https://wa.me/74951204567" target="_blank" rel="noopener">WhatsApp</a> ·
+                <a href="https://vk.com/muse_studio" target="_blank" rel="noopener">ВКонтакте</a>
+              </dd>
+            </div>
+          </dl>
+        </div>
+        <div class="map" data-reveal data-delay="1">
+          <iframe title="Карта: MUSE на Большой Дмитровке, 12" src="https://www.openstreetmap.org/export/embed.html?bbox=37.6035%2C55.7580%2C37.6190%2C55.7665&amp;layer=mapnik&amp;marker=55.7617%2C37.6112" loading="lazy"></iframe>
+          <div class="map__card">
+            <b>MUSE · студия маникюра</b>
+            Большая Дмитровка, 12, 2 этаж
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">muse<span class="logo__dot">.</span><small>студия маникюра</small></a>
+          <p>Небольшая студия в центре Москвы. Аккуратный маникюр, честные цены и уважение к вашему времени.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Студия</h4>
+          <ul>
+            <li>ул. Большая Дмитровка, 12<br>2 этаж, вход со двора</li>
+            <li>Ежедневно 10:00–21:00</li>
+            <li><a href="tel:+74951204567">+7 (495) 120-45-67</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Навигация</h4>
+          <ul>
+            <li><a href="services.html">Услуги и цены</a></li>
+            <li><a href="portfolio.html">Работы</a></li>
+            <li><a href="index.html#studio">О студии и мастера</a></li>
+            <li><a href="booking.html">Онлайн-запись</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Связаться</h4>
+          <ul>
+            <li><a href="tel:+74951204567" class="big">+7 (495) 120-45-67</a></li>
+            <li><a href="https://t.me/muse_studio" target="_blank" rel="noopener">Telegram · @muse_studio</a></li>
+            <li><a href="https://wa.me/74951204567" target="_blank" rel="noopener">WhatsApp</a></li>
+          </ul>
+          <div class="socials" style="margin-top: 16px;">
+            <a href="https://t.me/muse_studio" target="_blank" rel="noopener" aria-label="Telegram">TG</a>
+            <a href="https://wa.me/74951204567" target="_blank" rel="noopener" aria-label="WhatsApp">WA</a>
+            <a href="https://vk.com/muse_studio" target="_blank" rel="noopener" aria-label="ВКонтакте">VK</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> MUSE. Все права защищены.</span>
+        <a href="privacy.html">Политика конфиденциальности</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-book-bar">
+    <a class="btn btn--primary" href="#bookingTop">Записаться онлайн</a>
+  </div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/booking.js"></script>
+</body>
+</html>

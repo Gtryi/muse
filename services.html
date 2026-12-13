@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Услуги и цены — MUSE</title>
+  <meta name="description" content="Прайс-лист студии маникюра MUSE: комплексы, маникюр и покрытие, уход, дизайн и педикюр. Калькулятор стоимости и онлайн-запись.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="index.html" class="logo" aria-label="MUSE — на главную">muse<span class="logo__dot">.</span><small>студия маникюра</small></a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="services.html" class="is-active">Услуги и цены</a>
+        <a href="portfolio.html">Работы</a>
+        <a href="index.html#studio">О студии и мастера</a>
+        <a href="booking.html#contacts">Контакты</a>
+      </nav>
+      <a class="btn btn--primary header-cta" href="booking.html">Записаться</a>
+      <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu">
+    <nav class="mobile-menu__nav" aria-label="Мобильная навигация">
+      <a href="services.html">Услуги и цены</a>
+      <a href="portfolio.html">Работы</a>
+      <a href="index.html#studio">О студии и мастера</a>
+      <a href="booking.html#contacts">Контакты</a>
+      <a href="booking.html">Записаться</a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <strong>+7 (495) 120-45-67</strong>
+      <span>Москва, ул. Большая Дмитровка, 12, 2 этаж</span>
+      <span>Ежедневно с 10:00 до 21:00</span>
+    </div>
+  </div>
+
+  <main>
+    <section class="page-head">
+      <div class="wrap page-head__inner">
+        <div>
+          <div class="breadcrumbs"><a href="index.html">Главная</a> <span>/</span> <span>Услуги</span></div>
+          <h1>Услуги и цены</h1>
+        </div>
+        <p>Цены окончательные: материалы, снятие и уход уже входят в стоимость. Длительность указана для одного мастера.</p>
+      </div>
+    </section>
+
+    <div class="tabs-wrap">
+      <div class="wrap">
+        <div class="tabs" role="tablist" aria-label="Категории услуг">
+          <button class="tab is-active" type="button" role="tab" aria-selected="true" data-cat="complex">Комплексы<small>выгодно</small></button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-cat="manicure">Маникюр и покрытие</button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-cat="care">Уход и восстановление</button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-cat="design">Дизайн и укрепление</button>
+          <button class="tab" type="button" role="tab" aria-selected="false" data-cat="pedicure">Педикюр</button>
+        </div>
+      </div>
+    </div>
+
+    <section class="section" style="padding-top: 0;">
+      <div class="wrap services-layout">
+        <div>
+          <div class="service-list" id="serviceList" role="tabpanel"></div>
+          <p class="muted" style="margin-top: 24px; font-size: .8125rem;">Не знаете, что выбрать? Напишите в Telegram — подскажем по состоянию ногтей и вашим планам.</p>
+        </div>
+
+        <aside class="calculator" id="calculator" aria-label="Калькулятор стоимости">
+          <div class="calculator__head">
+            <h2>Ваш набор</h2>
+            <span id="calcCount">ничего не выбрано</span>
+          </div>
+          <div class="calc-list" id="calcList"></div>
+          <div class="calculator__total">
+            <div>
+              <strong id="calcSum">0 ₽</strong>
+              <span>итоговая стоимость</span>
+            </div>
+            <div class="calculator__time">
+              <b id="calcTime">—</b>
+              время процедуры
+            </div>
+          </div>
+          <button class="btn btn--primary btn--block" type="button" id="calcBook">Записаться с выбранными услугами</button>
+          <p class="calc-hint">Цена не изменится на месте. Снятие чужого покрытия отметьте отдельно.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="wrap">
+        <div class="cta-band" data-reveal>
+          <div>
+            <h2>Сначала вопрос?<br>Ответим без скриптов</h2>
+            <p>Расскажите, что хотите получить, и мы предложим услугу без лишних процедур. Или сразу выберите время онлайн.</p>
+          </div>
+          <div class="cta-band__actions">
+            <a class="btn btn--primary" href="booking.html">Записаться онлайн</a>
+            <a class="btn btn--ghost" href="https://t.me/muse_studio" target="_blank" rel="noopener" style="border-color: rgba(251,249,246,.28); color: var(--cream);">Написать в Telegram</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">muse<span class="logo__dot">.</span><small>студия маникюра</small></a>
+          <p>Небольшая студия в центре Москвы. Аккуратный маникюр, честные цены и уважение к вашему времени.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Студия</h4>
+          <ul>
+            <li>ул. Большая Дмитровка, 12<br>2 этаж, вход со двора</li>
+            <li>Ежедневно 10:00–21:00</li>
+            <li><a href="tel:+74951204567">+7 (495) 120-45-67</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Навигация</h4>
+          <ul>
+            <li><a href="services.html">Услуги и цены</a></li>
+            <li><a href="portfolio.html">Работы</a></li>
+            <li><a href="index.html#studio">О студии и мастера</a></li>
+            <li><a href="booking.html">Онлайн-запись</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Связаться</h4>
+          <ul>
+            <li><a href="tel:+74951204567" class="big">+7 (495) 120-45-67</a></li>
+            <li><a href="https://t.me/muse_studio" target="_blank" rel="noopener">Telegram · @muse_studio</a></li>
+            <li><a href="https://wa.me/74951204567" target="_blank" rel="noopener">WhatsApp</a></li>
+          </ul>
+          <div class="socials" style="margin-top: 16px;">
+            <a href="https://t.me/muse_studio" target="_blank" rel="noopener" aria-label="Telegram">TG</a>
+            <a href="https://wa.me/74951204567" target="_blank" rel="noopener" aria-label="WhatsApp">WA</a>
+            <a href="https://vk.com/muse_studio" target="_blank" rel="noopener" aria-label="ВКонтакте">VK</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> MUSE. Все права защищены.</span>
+        <a href="privacy.html">Политика конфиденциальности</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-book-bar">
+    <a class="btn btn--primary" href="booking.html">Записаться онлайн</a>
+  </div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/services.js"></script>
+</body>
+</html>

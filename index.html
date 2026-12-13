@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MUSE — студия маникюра в центре Москвы</title>
+  <meta name="description" content="Эстетичный маникюр с заботой о здоровье ногтей: стерильность по СанПиН, гарантия 7 дней и носка 3–4 недели. Запись онлайн.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="index.html" class="logo" aria-label="MUSE — на главную">muse<span class="logo__dot">.</span><small>студия маникюра</small></a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="services.html">Услуги и цены</a>
+        <a href="portfolio.html">Работы</a>
+        <a href="index.html#studio">О студии и мастера</a>
+        <a href="booking.html#contacts">Контакты</a>
+      </nav>
+      <a class="btn btn--primary header-cta" href="booking.html">Записаться</a>
+      <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu">
+    <nav class="mobile-menu__nav" aria-label="Мобильная навигация">
+      <a href="services.html">Услуги и цены</a>
+      <a href="portfolio.html">Работы</a>
+      <a href="index.html#studio">О студии и мастера</a>
+      <a href="booking.html#contacts">Контакты</a>
+      <a href="booking.html">Записаться</a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <strong>+7 (495) 120-45-67</strong>
+      <span>Москва, ул. Большая Дмитровка, 12, 2 этаж</span>
+      <span>Ежедневно с 10:00 до 21:00</span>
+    </div>
+  </div>
+
+  <main>
+    <!-- Первый экран -->
+    <section class="hero">
+      <div class="wrap hero__inner">
+        <div class="hero__text" data-reveal>
+          <p class="eyebrow">Студия маникюра в центре Москвы</p>
+          <h1 class="hero__title">Эстетичный маникюр с заботой <em>о здоровье ногтей</em></h1>
+          <p class="hero__lead">Стерильность по СанПиН, гарантия 7 дней и носка 3–4 недели. В прайсе уже есть всё нужное — без доплат «на месте».</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="booking.html">Записаться онлайн</a>
+            <a class="btn btn--ghost" href="portfolio.html">Смотреть работы</a>
+          </div>
+          <div class="hero__meta">
+            <div>
+              <strong>7 дней</strong>
+              <span>гарантия на покрытие</span>
+            </div>
+            <div>
+              <strong>3–4 недели</strong>
+              <span>средняя носка</span>
+            </div>
+            <div>
+              <strong>4 800+</strong>
+              <span>клиентов с 2019 года</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero__media" data-reveal data-delay="1">
+          <img src="assets/img/hero.jpg" alt="Руки с нюдовым глянцевым маникюром на тёплом бежевом фоне" width="1184" height="880" fetchpriority="high">
+          <span class="hero__caption">Нюд · миндаль</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>Стерилизация по СанПиН</span>
+        <span>Крафт-пакет вскрываем при вас</span>
+        <span>Гарантия 7 дней</span>
+        <span>Одноразовые файлы</span>
+        <span>Без скрытых доплат</span>
+        <span>Стерилизация по СанПиН</span>
+        <span>Крафт-пакет вскрываем при вас</span>
+        <span>Гарантия 7 дней</span>
+        <span>Одноразовые файлы</span>
+        <span>Без скрытых доплат</span>
+      </div>
+    </div>
+
+    <!-- Преимущества -->
+    <section class="section" id="why">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow">Почему MUSE</p>
+            <h2 class="h2">Три причины, по которым<br>к нам возвращаются</h2>
+          </div>
+          <p>Мы не делаем «быстро и как получится». Каждый визит — это понятный процесс, чистые инструменты и результат, который держится.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature" data-reveal>
+            <div class="feature__num">01</div>
+            <h3 class="feature__title">Стерильность без исключений</h3>
+            <p class="feature__text">Инструменты проходят три этапа обработки, а крафт-пакет мы вскрываем при вас.</p>
+            <ul class="feature__list">
+              <li>Дезинфекция и ультразвуковая мойка</li>
+              <li>Сухожаровой стерилизатор, 180 °C</li>
+              <li>Пилки и файлы — одноразовые</li>
+            </ul>
+          </article>
+          <article class="feature" data-reveal data-delay="1">
+            <div class="feature__num">02</div>
+            <h3 class="feature__title">Материалы, которые дружат с ногтем</h3>
+            <p class="feature__text">Работаем на премиальных базах и топах, подбираем систему под состояние пластины.</p>
+            <ul class="feature__list">
+              <li>Гибкие базы без усадки</li>
+              <li>IBX для восстановления</li>
+              <li>Снятие без травмы ногтя</li>
+            </ul>
+          </article>
+          <article class="feature" data-reveal data-delay="2">
+            <div class="feature__num">03</div>
+            <h3 class="feature__title">Сервис, который не утомляет</h3>
+            <p class="feature__text">Чай или кофе, спокойная музыка и «тихий визит» — если хочется побыть в тишине.</p>
+            <ul class="feature__list">
+              <li>Точное время без ожидания</li>
+              <li>Тихий визит без разговоров</li>
+              <li>Понятная цена до начала работы</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Популярные комплексы -->
+    <section class="section section--tight" id="popular">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow">Популярные комплексы</p>
+            <h2 class="h2">Готовые решения<br>по понятной цене</h2>
+          </div>
+          <a class="link-arrow" href="services.html">Весь прайс →</a>
+        </div>
+        <div class="complex-grid">
+          <article class="complex" data-reveal>
+            <div>
+              <div class="complex__top"><span>Выбор клиентов</span><span>01</span></div>
+              <h3 class="complex__title">Всё включено</h3>
+              <p class="complex__desc">Снятие, аппаратный маникюр, укрепление базой и гель-лак любого оттенка из палитры.</p>
+            </div>
+            <div class="complex__bottom">
+              <div>
+                <div class="complex__price">3 900 ₽</div>
+                <span class="complex__time">2 ч</span>
+              </div>
+              <a class="complex__arrow" href="services.html" aria-label="Открыть услугу «Всё включено»">→</a>
+            </div>
+          </article>
+          <article class="complex complex--accent" data-reveal data-delay="1">
+            <div>
+              <div class="complex__top"><span>Хит недели</span><span>02</span></div>
+              <h3 class="complex__title">Экспресс с покрытием</h3>
+              <p class="complex__desc">Быстрая обработка кутикулы, база и цвет без дизайна. Для тех, кто спешит.</p>
+            </div>
+            <div class="complex__bottom">
+              <div>
+                <div class="complex__price">2 800 ₽</div>
+                <span class="complex__time">1 ч 15 мин</span>
+              </div>
+              <a class="complex__arrow" href="services.html" aria-label="Открыть услугу «Экспресс с покрытием»">→</a>
+            </div>
+          </article>
+          <article class="complex" data-reveal data-delay="2">
+            <div>
+              <div class="complex__top"><span>Уход</span><span>03</span></div>
+              <h3 class="complex__title">SPA для рук</h3>
+              <p class="complex__desc">Маникюр, питательная маска, парафин и массаж кистей. Для сухой кожи и уставших рук.</p>
+            </div>
+            <div class="complex__bottom">
+              <div>
+                <div class="complex__price">3 200 ₽</div>
+                <span class="complex__time">1 ч 30 мин</span>
+              </div>
+              <a class="complex__arrow" href="services.html" aria-label="Открыть услугу «SPA для рук»">→</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Мини-галерея -->
+    <section class="section section--tight" id="works">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow">Избранные работы</p>
+            <h2 class="h2">Что получается<br>у наших мастеров</h2>
+          </div>
+          <a class="link-arrow" href="portfolio.html">Всё портфолио →</a>
+        </div>
+        <div class="mini-grid" data-reveal>
+          <a class="mini-card" href="portfolio.html">
+            <img src="assets/img/work-1.jpg" alt="Нюд с глянцем" loading="lazy">
+            <span class="mini-card__label">Нюд · Алина</span>
+          </a>
+          <a class="mini-card" href="portfolio.html">
+            <img src="assets/img/work-2.jpg" alt="Тонкий френч" loading="lazy">
+            <span class="mini-card__label">Френч · Мария</span>
+          </a>
+          <a class="mini-card" href="portfolio.html">
+            <img src="assets/img/work-3.jpg" alt="Молочный минимализм" loading="lazy">
+            <span class="mini-card__label">Минимализм · Дарья</span>
+          </a>
+          <a class="mini-card" href="portfolio.html">
+            <img src="assets/img/work-4.jpg" alt="Терракота и олива" loading="lazy">
+            <span class="mini-card__label">Яркий дизайн · Алина</span>
+          </a>
+          <a class="mini-card" href="portfolio.html">
+            <img src="assets/img/work-5.jpg" alt="Длинный нюд" loading="lazy">
+            <span class="mini-card__label">Нюд · Мария</span>
+          </a>
+          <a class="mini-card" href="portfolio.html">
+            <img src="assets/img/work-6.jpg" alt="Маникюр без покрытия" loading="lazy">
+            <span class="mini-card__label">Без покрытия · Дарья</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Команда -->
+    <section class="section" id="studio">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow">О студии и мастерах</p>
+            <h2 class="h2">Три мастера,<br>один стандарт качества</h2>
+          </div>
+          <p>Небольшая команда в двух минутах от метро. Каждый мастер работает в студии не меньше четырёх лет и проходит внутреннюю аттестацию два раза в год.</p>
+        </div>
+        <div class="master-grid">
+          <article class="master" data-reveal>
+            <div class="master__photo">
+              <img src="assets/img/master-1.jpg" alt="Алина Ковалёва, топ-мастер" loading="lazy">
+              <span class="master__grade master__grade--top">Топ-мастер</span>
+            </div>
+            <div class="master__body">
+              <h3 class="master__name">Алина Ковалёва</h3>
+              <p class="master__meta">Стаж 7 лет · дизайн и укрепление</p>
+              <p class="master__about">Любит чистые линии и спокойные оттенки. Сложный дизайн без потери аккуратности.</p>
+              <div class="master__tags"><span>Френч</span><span>Дизайн</span><span>Укрепление</span></div>
+              <a class="btn btn--ghost btn--sm btn--block" href="booking.html?master=alina">Записаться к мастеру</a>
+            </div>
+          </article>
+          <article class="master" data-reveal data-delay="1">
+            <div class="master__photo">
+              <img src="assets/img/master-2.jpg" alt="Мария Стеценко, мастер" loading="lazy">
+              <span class="master__grade">Мастер</span>
+            </div>
+            <div class="master__body">
+              <h3 class="master__name">Мария Стеценко</h3>
+              <p class="master__meta">Стаж 4 года · нюд и минимализм</p>
+              <p class="master__about">Делает форму, удобную в быту, и наращивание, которое не мешает жить.</p>
+              <div class="master__tags"><span>Нюд</span><span>Минимализм</span><span>Наращивание</span></div>
+              <a class="btn btn--ghost btn--sm btn--block" href="booking.html?master=maria">Записаться к мастеру</a>
+            </div>
+          </article>
+          <article class="master" data-reveal data-delay="2">
+            <div class="master__photo">
+              <img src="assets/img/master-3.jpg" alt="Дарья Ильина, топ-мастер" loading="lazy">
+              <span class="master__grade master__grade--top">Топ-мастер</span>
+            </div>
+            <div class="master__body">
+              <h3 class="master__name">Дарья Ильина</h3>
+              <p class="master__meta">Стаж 9 лет · педикюр и восстановление</p>
+              <p class="master__about">Работает с IBX и проблемными пластинами. Объясняет, что происходит с ногтями.</p>
+              <div class="master__tags"><span>Педикюр</span><span>IBX</span><span>Восстановление</span></div>
+              <a class="btn btn--ghost btn--sm btn--block" href="booking.html?master=daria">Записаться к мастеру</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section class="section reviews" id="reviews">
+      <div class="wrap">
+        <div class="reviews-head" data-reveal>
+          <div>
+            <p class="eyebrow">Отзывы</p>
+            <h2 class="h2">Клиенты говорят<br>спокойно и по делу</h2>
+          </div>
+          <div class="slider-nav">
+            <button type="button" data-reviews-prev aria-label="Предыдущий отзыв">←</button>
+            <button type="button" data-reviews-next aria-label="Следующий отзыв">→</button>
+          </div>
+        </div>
+        <div class="reviews-slider" data-reveal>
+          <article class="review-card">
+            <div class="review-card__stars" aria-label="5 из 5">★★★★★</div>
+            <p class="review-card__text">«Пришла со сломанным ногтем и уставшими руками. Алина выровняла форму, покрытие держится четвёртую неделю без сколов. Отдельное спасибо за тишину».</p>
+            <p class="review-card__author">Анна, 29 лет</p>
+          </article>
+          <article class="review-card">
+            <div class="review-card__stars" aria-label="5 из 5">★★★★★</div>
+            <p class="review-card__text">«Первый раз видела, как крафт-пакет с инструментами вскрывают при мне. Мелочь, а доверия стало намного больше. Маникюр аккуратный, без «мяса» на кутикуле».</p>
+            <p class="review-card__author">Ксения, 34 года</p>
+          </article>
+          <article class="review-card">
+            <div class="review-card__stars" aria-label="5 из 5">★★★★★</div>
+            <p class="review-card__text">«Хожу к Дарье на педикюр второй год. Она единственная, кто спокойно объясняет, что происходит с ногтями, и не навязывает лишние процедуры. Цена совпадает с прайсом».</p>
+            <p class="review-card__author">Ольга, 41 год</p>
+          </article>
+          <article class="review-card">
+            <div class="review-card__stars" aria-label="5 из 5">★★★★★</div>
+            <p class="review-card__text">«Записывалась через сайт вечером, всё заняло минуты три. Понравилось, что сразу видно цену и время, не нужно ничего уточнять в переписке».</p>
+            <p class="review-card__author">Марина, 26 лет</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="wrap">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow">Частые вопросы</p>
+            <h2 class="h2">Коротко о главном</h2>
+          </div>
+          <p>Если ответа нет — напишите в Telegram. Отвечаем в рабочее время за 10–15 минут.</p>
+        </div>
+        <div class="faq-list" data-reveal>
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-1">Как вы следите за стерильностью?<span class="faq-icon" aria-hidden="true"></span></button>
+            <div class="faq-answer" id="faq-1"><p>Инструменты проходят три этапа: дезинфекция, ультразвуковая мойка и сухожаровой стерилизатор при 180 °C. Крафт-пакет вскрываем при вас, а одноразовые пилки и файлы используем один раз.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-2">Что входит в гарантию 7 дней?<span class="faq-icon" aria-hidden="true"></span></button>
+            <div class="faq-answer" id="faq-2"><p>Если в течение недели появился скол или отслойка по нашей вине, мы бесплатно исправим ноготь. Гарантия не действует при механических повреждениях и самостоятельном снятии покрытия.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-3">Снимаете ли вы покрытие другого салона?<span class="faq-icon" aria-hidden="true"></span></button>
+            <div class="faq-answer" id="faq-3"><p>Да. Снятие чужого покрытия стоит 500 ₽ и занимает около 30 минут. Если покрытие нанесено на наращённые ногти, предупредите заранее — мастеру нужно больше времени.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-4">Что будет, если я опоздаю?<span class="faq-icon" aria-hidden="true"></span></button>
+            <div class="faq-answer" id="faq-4"><p>Позвоните нам. До 10 минут опоздания принимаем без потери услуги. Дальше мастер может сократить процедуру, чтобы не задержать следующего клиента.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-5">Можно ли прийти без покрытия?<span class="faq-icon" aria-hidden="true"></span></button>
+            <div class="faq-answer" id="faq-5"><p>Конечно. Аппаратный маникюр без покрытия — 1900 ₽. Ноготь остаётся дышащим, а мастер отполирует пластину до ровного блеска.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Запись -->
+    <section class="section section--tight">
+      <div class="wrap">
+        <div class="cta-band" data-reveal>
+          <div>
+            <h2>Свободное окно<br>уже на этой неделе</h2>
+            <p>Выберите услугу, мастера и время — запись займёт меньше трёх минут. Подтвердим в мессенджере.</p>
+          </div>
+          <div class="cta-band__actions">
+            <a class="btn btn--primary" href="booking.html">Записаться онлайн</a>
+            <a class="btn btn--ghost" href="tel:+74951204567" style="border-color: rgba(251,249,246,.28); color: var(--cream);">+7 (495) 120-45-67</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contacts">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">muse<span class="logo__dot">.</span><small>студия маникюра</small></a>
+          <p>Небольшая студия в центре Москвы. Аккуратный маникюр, честные цены и уважение к вашему времени.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Студия</h4>
+          <ul>
+            <li>ул. Большая Дмитровка, 12<br>2 этаж, вход со двора</li>
+            <li>Ежедневно 10:00–21:00</li>
+            <li><a href="tel:+74951204567">+7 (495) 120-45-67</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Навигация</h4>
+          <ul>
+            <li><a href="services.html">Услуги и цены</a></li>
+            <li><a href="portfolio.html">Работы</a></li>
+            <li><a href="index.html#studio">О студии и мастера</a></li>
+            <li><a href="booking.html">Онлайн-запись</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Связаться</h4>
+          <ul>
+            <li><a href="tel:+74951204567" class="big">+7 (495) 120-45-67</a></li>
+            <li><a href="https://t.me/muse_studio" target="_blank" rel="noopener">Telegram · @muse_studio</a></li>
+            <li><a href="https://wa.me/74951204567" target="_blank" rel="noopener">WhatsApp</a></li>
+          </ul>
+          <div class="socials" style="margin-top: 16px;">
+            <a href="https://t.me/muse_studio" target="_blank" rel="noopener" aria-label="Telegram">TG</a>
+            <a href="https://wa.me/74951204567" target="_blank" rel="noopener" aria-label="WhatsApp">WA</a>
+            <a href="https://vk.com/muse_studio" target="_blank" rel="noopener" aria-label="ВКонтакте">VK</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> MUSE. Все права защищены.</span>
+        <a href="privacy.html">Политика конфиденциальности</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-book-bar">
+    <a class="btn btn--primary" href="booking.html">Записаться онлайн</a>
+  </div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
